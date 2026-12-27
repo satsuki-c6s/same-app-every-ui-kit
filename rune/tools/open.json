@@ -1,0 +1,139 @@
+[
+{
+"t": 0.8,
+"type": "tap",
+"key": "search/wrapper/input"
+},
+{
+"t": 1.6,
+"type": "type",
+"text": "vue",
+"every": 0.09
+},
+{
+"t": 3.47,
+"type": "key",
+"name": "Backspace"
+},
+{
+"t": 3.62,
+"type": "key",
+"name": "Backspace"
+},
+{
+"t": 3.77,
+"type": "key",
+"name": "Backspace"
+},
+{
+"t": 4.42,
+"type": "tap",
+"key": "language-trigger"
+},
+{
+"t": 5.22,
+"type": "type",
+"text": "Ty",
+"every": 0.09
+},
+{
+"t": 6.3,
+"type": "key",
+"name": "Enter"
+},
+{
+"t": 7.6,
+"type": "tap",
+"key": "fullName"
+},
+{
+"t": 9.0,
+"type": "double-click",
+"key": "vuejs/vue"
+},
+{
+"t": 11.2,
+"type": "key",
+"name": "Escape"
+},
+{
+"t": 12.0,
+"type": "tap",
+"key": "segment1"
+},
+{
+"t": 12.9,
+"type": "tap",
+"key": "name/wrapper/input"
+},
+{
+"t": 13.3,
+"type": "type",
+"text": "owner/repo",
+"every": 0.09
+},
+{
+"t": 14.6,
+"type": "tap",
+"key": "form-language-value-trigger"
+},
+{
+"t": 15.4,
+"type": "type",
+"text": "Dart",
+"every": 0.09
+},
+{
+"t": 16.36,
+"type": "key",
+"name": "Enter"
+},
+{
+"t": 17.06,
+"type": "tap",
+"key": "url/wrapper/input"
+},
+{
+"t": 17.46,
+"type": "type",
+"text": "https://example.com/a",
+"every": 0.09
+},
+{
+"t": 19.75,
+"type": "tap",
+"key": "date-1-picker"
+},
+{
+"t": 21.05,
+"type": "key",
+"name": "ArrowRight"
+},
+{
+"t": 21.35,
+"type": "key",
+"name": "ArrowRight"
+},
+{
+"t": 21.65,
+"type": "key",
+"name": "Enter"
+},
+{
+"t": 22.65,
+"type": "tap",
+"x": 312,
+"y": 504.5
+},
+{
+"t": 24.85,
+"type": "tap",
+"key": "segment0"
+},
+{
+"t": 25.65,
+"type": "tap",
+"x": 843.4,
+"y": 44
+}
+]
